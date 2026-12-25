@@ -1,0 +1,467 @@
+/* Quiz Patente B di Bisesi Gianluca — stile condiviso */
+:root {
+  --blu: #1f4e79;
+  --blu-scuro: #14334f;
+  --blu-chiaro: #2f6aa5;
+  --grigio: #5a6570;
+  --grigio-chiaro: #eef1f4;
+  --accento: #2563eb;
+  --accento-scuro: #1e40af;
+  --accento-chiaro: #eff6ff;
+  --oro: #d4a017;
+  --verde: #1e6b34;
+  --verde-chiaro: #e6f4ea;
+  --rosso: #a1271b;
+  --rosso-chiaro: #fdecea;
+  --testo: #22282e;
+  --sfondo: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Sora", "Segoe UI", Arial, Helvetica, sans-serif;
+  color: var(--testo);
+  background: var(--sfondo);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--blu);
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+header .nome-sito {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+header .sottotitolo {
+  margin: 0.2rem 0 0.8rem;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  justify-content: center;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+nav a:hover { text-decoration: underline; }
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.2rem 1rem 2rem;
+}
+
+h1 { color: var(--blu); font-size: 1.8rem; margin-top: 0.4rem; }
+h2 { color: var(--blu); font-size: 1.3rem; margin-top: 2rem; }
+
+a { color: var(--blu-chiaro); }
+
+.passaggi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.passaggio {
+  background: var(--grigio-chiaro);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.passaggio .numero {
+  display: inline-block;
+  background: var(--accento);
+  color: #fff;
+  font-weight: 800;
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  line-height: 2rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.passaggio p { margin: 0; }
+
+.pulsante {
+  display: inline-block;
+  background: var(--accento);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.7rem 1.3rem;
+  border: none;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.pulsante:hover { opacity: 0.9; }
+.pulsante:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.pulsante-secondario { background: var(--blu-chiaro); }
+.pulsante-blu { background: var(--blu); }
+.pulsante-whatsapp { background: #25d366; }
+
+.nota { font-size: 0.9rem; color: var(--grigio); }
+
+footer {
+  background: var(--blu);
+  color: #fff;
+  padding: 1.2rem 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+footer a { color: #ffd9ae; }
+
+@media (max-width: 600px) {
+  header .nome-sito { font-size: 1.25rem; }
+  h1 { font-size: 1.5rem; }
+  nav ul { gap: 0.3rem 0.9rem; }
+}
+
+/* CENTRATURA GENERALE — regola di Gianluca del 24/12/2026: tutto centrato su tutti i siti, visione ottimale anche su smartphone */
+h1,h2,h3,h4{text-align:center}
+section p,.section-lead,.lead{text-align:center}
+ul,ol{list-style-position:inside}
+
+/* === Account, registrazione e blocco area di lavoro === */
+.banner-gratuito {
+  background: #fff8ec;
+  border: 2px solid #f0dcb4;
+  color: #7a5410;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  font-weight: 800;
+  text-align: center;
+  font-size: 1.05rem;
+  margin: 1rem 0;
+}
+
+.blocco-registrazione {
+  border: 3px solid var(--accento);
+  border-radius: 14px;
+  background: var(--accento-chiaro);
+  padding: 1.6rem 1rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.blocco-registrazione .blocco-titolo {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--blu);
+  margin: 0.2rem 0 0.6rem;
+}
+
+.auth-griglia {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.auth-box {
+  border: 1px solid var(--grigio-chiaro);
+  border-radius: 8px;
+  padding: 1rem;
+  background: #fbfcfd;
+  text-align: left;
+}
+
+.auth-box label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+.auth-box input,
+.auth-box select,
+.auth-box textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.55rem;
+  border: 1px solid var(--grigio);
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 400;
+  background: #fff;
+}
+
+.auth-box .pulsante { border: none; cursor: pointer; font: inherit; margin-right: 0.4rem; }
+.auth-box .pulsante:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.pulsante-google { background: var(--blu-chiaro); }
+
+.auth-msg {
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin: 1rem 0;
+}
+
+.auth-msg.ok { background: var(--verde-chiaro); color: var(--verde); border: 1px solid var(--verde); }
+.auth-msg.errore { background: var(--rosso-chiaro); color: var(--rosso); border: 1px solid var(--rosso); }
+
+.msg {
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin: 0.8rem 0;
+  text-align: left;
+}
+.msg.ok { background: var(--verde-chiaro); color: var(--verde); border: 1px solid var(--verde); }
+.msg.errore { background: var(--rosso-chiaro); color: var(--rosso); border: 1px solid var(--rosso); }
+.msg.info { background: var(--accento-chiaro); color: var(--blu); border: 1px solid var(--blu); }
+
+/* === Quiz Patente B: area di lavoro === */
+.schede-modalita {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin: 1rem 0 1.4rem;
+}
+
+.schede-modalita .scheda {
+  font: inherit;
+  font-weight: 700;
+  padding: 0.6rem 1.15rem;
+  border-radius: 999px;
+  border: 2px solid var(--accento);
+  background: #fff;
+  color: var(--accento-scuro);
+  cursor: pointer;
+}
+
+.schede-modalita .scheda.attiva {
+  background: var(--accento);
+  color: #fff;
+}
+
+.griglia-argomenti {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.carta-argomento {
+  border: 1px solid var(--grigio-chiaro);
+  border-top: 5px solid var(--accento);
+  border-radius: 10px;
+  background: #fbfcfd;
+  padding: 1rem;
+  text-align: center;
+}
+
+.carta-argomento .num-arg {
+  display: inline-block;
+  background: var(--accento);
+  color: #fff;
+  font-weight: 800;
+  border-radius: 50%;
+  width: 2.2rem;
+  height: 2.2rem;
+  line-height: 2.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.carta-argomento h3 { margin: 0.2rem 0 0.4rem; color: var(--blu); font-size: 1.05rem; }
+.carta-argomento p { margin: 0.2rem 0 0.7rem; }
+
+.barra-progresso {
+  background: var(--grigio-chiaro);
+  border-radius: 999px;
+  height: 0.7rem;
+  overflow: hidden;
+  margin: 0.5rem auto;
+  max-width: 420px;
+}
+
+.barra-progresso .riempimento {
+  background: var(--accento);
+  height: 100%;
+  border-radius: 999px;
+}
+
+.quiz-box {
+  border: 2px solid var(--accento);
+  border-radius: 14px;
+  background: var(--accento-chiaro);
+  padding: 1.4rem 1rem;
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.quiz-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.4rem;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--blu);
+  margin-bottom: 0.8rem;
+}
+
+.quiz-timer {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--accento-scuro);
+}
+
+.quiz-timer.urgente { color: var(--rosso); }
+
+.quiz-domanda {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0.6rem auto 1.1rem;
+  max-width: 680px;
+}
+
+.quiz-risposte {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-vero, .btn-falso {
+  font: inherit;
+  font-size: 1.3rem;
+  font-weight: 800;
+  min-width: 9.5rem;
+  padding: 1rem 2rem;
+  border-radius: 999px;
+  border: 3px solid transparent;
+  cursor: pointer;
+  color: #fff;
+}
+
+.btn-vero { background: var(--verde); }
+.btn-falso { background: var(--rosso); }
+.btn-vero:hover, .btn-falso:hover { opacity: 0.9; }
+.btn-vero.scelto, .btn-falso.scelto { border-color: var(--blu-scuro); box-shadow: 0 0 0 3px rgba(20,51,79,0.25); }
+.btn-vero:disabled, .btn-falso:disabled { opacity: 0.55; cursor: default; }
+
+.quiz-feedback {
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1.1rem auto 0;
+  max-width: 680px;
+  text-align: left;
+}
+
+.quiz-feedback.giusta { background: var(--verde-chiaro); border: 1px solid var(--verde); color: #14532d; }
+.quiz-feedback.sbagliata { background: var(--rosso-chiaro); border: 1px solid var(--rosso); color: #7f1d1d; }
+.quiz-feedback .esito { font-weight: 800; font-size: 1.1rem; }
+
+.quiz-azioni {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+  margin: 1.1rem 0 0;
+}
+
+.esito-finale {
+  border-radius: 14px;
+  padding: 1.6rem 1rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.esito-finale.idoneo { background: var(--verde-chiaro); border: 3px solid var(--verde); }
+.esito-finale.non-idoneo { background: var(--rosso-chiaro); border: 3px solid var(--rosso); }
+.esito-finale .grande {
+  font-size: 1.7rem;
+  font-weight: 800;
+  margin: 0.2rem 0;
+}
+.esito-finale.idoneo .grande { color: var(--verde); }
+.esito-finale.non-idoneo .grande { color: var(--rosso); }
+
+.lista-correzioni {
+  text-align: left;
+  max-width: 760px;
+  margin: 1rem auto;
+}
+
+.lista-correzioni .correzione {
+  border: 1px solid var(--grigio-chiaro);
+  border-left: 5px solid var(--rosso);
+  border-radius: 8px;
+  background: #fbfcfd;
+  padding: 0.8rem 1rem;
+  margin: 0.7rem 0;
+}
+
+.lista-correzioni .correzione.giusta { border-left-color: var(--verde); }
+.lista-correzioni .correzione .c-domanda { font-weight: 700; }
+.lista-correzioni .correzione .c-spiega { color: var(--grigio); font-size: 0.95rem; }
+
+.tabella-progressi {
+  width: 100%;
+  max-width: 680px;
+  margin: 1rem auto;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tabella-progressi th, .tabella-progressi td {
+  border: 1px solid var(--grigio-chiaro);
+  padding: 0.55rem 0.7rem;
+}
+
+.tabella-progressi th { background: var(--accento-chiaro); color: var(--blu); }
+
+.griglia-inarrivo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.carta-inarrivo {
+  border: 2px dashed var(--grigio);
+  border-radius: 10px;
+  background: #fbfcfd;
+  padding: 1rem;
+  text-align: center;
+  color: var(--grigio);
+}
+
+.carta-inarrivo h3 { margin: 0.2rem 0 0.4rem; color: var(--blu); }
+.carta-inarrivo .etichetta {
+  display: inline-block;
+  background: var(--oro);
+  color: #3a2c07;
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  border-radius: 999px;
+  padding: 0.2rem 0.8rem;
+  margin-top: 0.4rem;
+}
