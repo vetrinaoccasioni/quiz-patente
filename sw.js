@@ -1,6 +1,6 @@
 // Service worker Quiz Patente B di Bisesi Gianluca — cache leggera per avvio rapido dell'app installata.
 // Nota: i moduli Firebase arrivano da CDN esterni e non vengono messi in cache qui.
-var CACHE = "quiz-patente-v1";
+var CACHE = "quiz-patente-v2";
 var PAGINE = [
   "./",
   "./index.html",
