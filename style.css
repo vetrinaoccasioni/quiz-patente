@@ -1,4 +1,4 @@
-/* Quiz Patente B di Bisesi Gianluca — stile condiviso */
+/* App quiz per tutte le patenti di Bisesi Gianluca — stile condiviso */
 :root {
   --blu: #1f4e79;
   --blu-scuro: #14334f;
@@ -235,7 +235,7 @@ ul,ol{list-style-position:inside}
 .msg.errore { background: var(--rosso-chiaro); color: var(--rosso); border: 1px solid var(--rosso); }
 .msg.info { background: var(--accento-chiaro); color: var(--blu); border: 1px solid var(--blu); }
 
-/* === Quiz Patente B: area di lavoro === */
+/* === Quiz Patenti: area di lavoro === */
 .schede-modalita {
   display: flex;
   flex-wrap: wrap;
@@ -471,3 +471,32 @@ ul,ol{list-style-position:inside}
 @media (display-mode: standalone) {
   .bp-pill, .bp-pop, .gbv-box, .rete-strip, .tst-box, .gbv-promo, .installa-app, .banner-gratuito, .rete-vetrina { display: none !important; }
 }
+
+/* === Schermata interna dell'app installata (display-mode: standalone) ===
+   Dentro l'app installata si vede SOLO la schermata di scelta: la domanda
+   sulle tipologie di esame con i bottoni e il blocco manuali con la tendina.
+   Tutto il resto della home (testata, menu, tester, installa, benvenuto,
+   sezioni, biglietto, pillole, rete, footer, chat) resta nascosto.
+   Con la classe body.quiz-aperto (bottone Patente B) la schermata si chiude
+   e compare il contenuto del quiz B già presente nella pagina. */
+#schermata-app { display: none; }
+#btn-torna-scelta { display: none; }
+.schermata-domanda { color: var(--blu); font-size: 1.45rem; text-align: center; margin: 1rem 0 1.2rem; }
+.griglia-tipologie { display: grid; grid-template-columns: 1fr; gap: 0.7rem; margin: 0 auto 1.6rem; max-width: 520px; }
+.btn-tipologia { display: block; text-align: center; background: var(--accento); color: #fff; font: inherit; font-weight: 800; font-size: 1.08rem; padding: 1rem 1.2rem; border: none; border-radius: 12px; cursor: pointer; text-decoration: none; }
+.btn-tipologia:hover { opacity: 0.92; }
+.schermata-manuali { max-width: 520px; margin: 0 auto; background: var(--accento-chiaro); border: 2px solid var(--accento); border-radius: 14px; padding: 1.1rem 1rem; text-align: center; }
+.schermata-manuali h3 { color: var(--blu); margin: 0.2rem 0 0.8rem; font-size: 1.08rem; }
+.schermata-manuali select { width: 100%; padding: 0.8rem; border: 1px solid var(--grigio); border-radius: 8px; font: inherit; background: #fff; }
+
+@media (display-mode: standalone) {
+  header, footer, .cf-bottone, .gbv-lb { display: none !important; }
+  #schermata-app { display: block; }
+  body:not(.quiz-aperto) main > *:not(#schermata-app) { display: none !important; }
+  body.quiz-aperto #schermata-app { display: none !important; }
+  body.quiz-aperto #btn-torna-scelta { display: inline-block; }
+}
+
+/* Striscia "La nostra rete": rimossa da tutti i siti (decisione Gianluca 29/12/2026) */
+div[style*="background:#111111"][style*="font-family:Arial,sans-serif"]{display:none!important}
+div[style*="background:#122019"][style*="font-family:Arial,sans-serif"]{display:none!important}

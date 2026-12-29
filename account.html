@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/webp" href="logo.webp">
-<title>Accedi o registrati — Quiz Patente B di Bisesi Gianluca</title>
-<meta name="description" content="Registrati gratis a Quiz Patente B di Bisesi Gianluca: account gratuito con verifica email, così ti alleni subito all'esame di teoria della patente B con centinaia di domande Vero/Falso.">
+<title>Accedi o registrati — App quiz per tutte le patenti di Bisesi Gianluca</title>
+<meta name="description" content="Registrati gratis a App quiz per tutte le patenti di Bisesi Gianluca: account gratuito con verifica email, così ti alleni subito all'esame di teoria della patente B con centinaia di domande Vero/Falso.">
 <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#1f4e79">
   <link rel="stylesheet" href="style.css">
@@ -17,13 +17,14 @@
 </head>
 <body>
 <header>
-  <a href="https://gianlucabisesisocialmediamanager.space/" target="_blank" rel="noopener" title="Siti Web & Social Media Manager — sito principale"><img src="logo.webp" alt="Logo Quiz Patente B di Bisesi Gianluca" style="display:block;margin:10px auto;max-width:200px;height:auto"></a>
-  <p class="nome-sito">Quiz Patente B di Bisesi Gianluca</p>
+  <a href="https://gianlucabisesisocialmediamanager.space/" target="_blank" rel="noopener" title="Siti Web & Social Media Manager — sito principale"><img src="logo.webp" alt="Logo App quiz per tutte le patenti di Bisesi Gianluca" style="display:block;margin:10px auto;max-width:200px;height:auto"></a>
+  <p class="nome-sito">App quiz per tutte le patenti di Bisesi Gianluca</p>
   <p class="sottotitolo">Allenati all'esame di teoria, un Vero/Falso alla volta</p>
   <nav>
     <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="affermazioni.html">Le affermazioni vere</a></li>
+      <li><a href="manuali/index.html">📚 Manuali</a></li>
       <li><a href="privacy.html">Privacy</a></li>
       <li><a href="account.html" id="auth-link">Accedi</a></li>
     </ul>
@@ -34,7 +35,7 @@
   <p id="auth-msg" class="auth-msg" style="display:none"></p>
 
   <div id="box-non-autenticato">
-    <p>Quiz Patente B è <strong>gratuito</strong>: per usarlo serve solo la <strong>registrazione gratuita con email verificata</strong>. Il tuo account è <strong>unico per tutti i nostri siti</strong> — Quiz Patente B, Video Organizer, Convertitore File, PC Facile, Vetrina Lavoro, Vetrina Auto, Vetrina Occasioni Termini Imerese e l'area clienti di Siti Web &amp; Social Media Manager. Dopo la registrazione ti chiediamo di confermare la tua email: è il modo per tenere i nostri strumenti gratuiti puliti e senza abusi. I tuoi progressi e i tuoi errori restano comunque <strong>solo sul tuo dispositivo</strong>.</p>
+    <p>App quiz per tutte le patenti di Bisesi Gianluca è <strong>gratuita</strong>: per usarla serve solo la <strong>registrazione gratuita con email verificata</strong>. Il tuo account è <strong>unico per tutti i nostri siti</strong> — Quiz Patenti, Video Organizer, Convertitore File, PC Facile, Vetrina Lavoro, Vetrina Auto, Vetrina Occasioni Termini Imerese e l'area clienti di Siti Web &amp; Social Media Manager. Dopo la registrazione ti chiediamo di confermare la tua email: è il modo per tenere i nostri strumenti gratuiti puliti e senza abusi. I tuoi progressi e i tuoi errori restano comunque <strong>solo sul tuo dispositivo</strong>.</p>
 
     <div class="auth-griglia">
       <form id="form-accesso" class="auth-box">
@@ -85,7 +86,7 @@
       <p id="otp-msg" class="auth-msg" style="display:none"></p>
     </div>
 
-    <p>Con l'email verificata puoi usare subito Quiz Patente B:</p>
+    <p>Con l'email verificata puoi usare subito App quiz per tutte le patenti di Bisesi Gianluca:</p>
     <p><a class="pulsante" href="index.html">Vai ai quiz</a> <a class="pulsante pulsante-blu" href="affermazioni.html">Ripassa le affermazioni vere</a></p>
 
     <p><button type="button" id="btn-esci" class="pulsante pulsante-google">Esci</button></p>
@@ -94,9 +95,9 @@
 
 <!-- BANNER OPPORTUNITA (approvati da Gianluca il 24/12/2026) -->
 <style>
-.bp-pill{display:flex;align-items:center;justify-content:center;gap:14px;width:92%;max-width:900px;margin:0 auto 12px;padding:13px 26px;border:2px solid #c9a227;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);font-weight:700;font-size:1.06rem;line-height:1.25;text-align:center;font-family:'Poppins',Arial,Helvetica,sans-serif;box-sizing:border-box}
-.bp-pill .bp-cta{font-weight:900;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
-.bp-chip{flex:0 0 auto;width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.15rem;box-sizing:border-box}
+.bp-pill{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:92%;max-width:500px;min-height:46px;margin:0 auto 7px;padding:7px 16px;border:2px solid #c9a227;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);font-weight:700;font-size:.85rem;line-height:1.25;text-align:left;font-family:'Poppins',Arial,Helvetica,sans-serif;box-sizing:border-box}
+.bp-pill .bp-cta{font-weight:900;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}.bp-pill>span:last-child{flex:1 1 auto;min-width:0}
+.bp-chip{flex:0 0 auto;width:30px;height:30px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.15rem;box-sizing:border-box}
 .bp-chip small{font-size:.85rem}
 .bp-satispay{background:linear-gradient(135deg,#ff3d2e,#e01e14);color:#ffffff}
 .bp-satispay .bp-chip{background:#ffffff;color:#e01e14}
@@ -106,7 +107,7 @@
 .bp-revbiz .bp-chip{background:#ffffff;color:#0a2a52}
 .bp-duo{background:linear-gradient(135deg,#d9ab2d,#a87f14);color:#2e2100}
 .bp-duo .bp-chip{background:#3a2c05;color:#f2c94c}
-@media (max-width:560px){.bp-pill{font-size:.95rem;padding:12px 16px;gap:10px}.bp-chip{width:32px;height:32px;font-size:1rem}}
+@media (max-width:560px){.bp-pill{font-size:.95rem;padding:12px 16px;gap:10px}.bp-chip{width:26px;height:26px;font-size:.9rem}}
 </style>
 <a class="bp-pill bp-satispay" href="https://web.satispay.com/promocode/289ca38e-bb15-440d-ae0c-bcb210de883a" target="_blank" rel="noopener sponsored"><span class="bp-chip">S</span><span>Non hai ancora Satispay? Per te <b>5€ di benvenuto</b> &nbsp;<span class="bp-cta">Scarica ora</span></span></a>
 
@@ -144,7 +145,7 @@
 .gbv-prev{display:inline-block;background:#1f4e79;color:#fff;font-weight:800;font-size:1.05rem;padding:14px 26px;border-radius:999px;text-decoration:none}
 @keyframes gbvScorri{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes gbvLamp{0%,100%{opacity:1}50%{opacity:.45}}
-.gbv-gal{overflow:hidden;margin-top:20px}.gbv-gal-in{display:flex;gap:12px;width:max-content;animation:gbvGal 116s linear infinite}.gbv-gal:hover .gbv-gal-in{animation-play-state:paused}.gbv-gal img{height:230px;width:auto;border-radius:12px;cursor:pointer;flex:0 0 auto;box-shadow:0 4px 12px rgba(10,37,71,.18)}@media (max-width:560px){.gbv-gal img{height:160px}}@keyframes gbvGal{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.gbv-gal-in{animation:none}}.gbv-lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99999;cursor:pointer}.gbv-lb.open{display:flex}.gbv-lb img{max-width:94vw;max-height:92vh;border-radius:10px} </style>
+.gbv-gal{overflow:hidden;margin-top:12px}.gbv-gal-in{display:flex;gap:12px;width:max-content;animation:gbvGal 116s linear infinite}.gbv-gal:hover .gbv-gal-in{animation-play-state:paused}.gbv-gal img{height:148px;width:auto;border-radius:12px;cursor:pointer;flex:0 0 auto;box-shadow:0 4px 12px rgba(10,37,71,.18)}@media (max-width:560px){.gbv-gal img{height:108px}}@keyframes gbvGal{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.gbv-gal-in{animation:none}}.gbv-lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99999;cursor:pointer}.gbv-lb.open{display:flex}.gbv-lb img{max-width:94vw;max-height:92vh;border-radius:10px} </style>
 <div class="gbv-box">
   <div class="gbv-riga">
     <div class="gbv-foto">
@@ -155,7 +156,7 @@
     <div class="gbv-corpo">
       <h3>Vuoi che lo facciamo noi?</h3>
       <div class="gbv-scorri"><span class="in"><span style="color:#e67e00">SITO VETRINA 99&euro;</span> <span>&bull;</span> <span style="color:#2471a3">GESTIONE SOCIAL 99&euro;/MESE</span> <span>&bull;</span> <span style="color:#7d3c98">PACCHETTO COMPLETO 150&euro;/MESE</span> <span>&bull;</span> <span style="color:#1e8449">APP VETRINA 249&euro;</span> <span>&bull;</span> <span style="color:#b03a2e">APP SU MISURA DA 499&euro;</span> <span>&bull;</span> <span style="color:#e67e00">PREVENTIVO GRATUITO</span> <span>&bull;</span> <span style="color:#e67e00">SITO VETRINA 99&euro;</span> <span>&bull;</span> <span style="color:#2471a3">GESTIONE SOCIAL 99&euro;/MESE</span> <span>&bull;</span> <span style="color:#7d3c98">PACCHETTO COMPLETO 150&euro;/MESE</span> <span>&bull;</span> <span style="color:#1e8449">APP VETRINA 249&euro;</span> <span>&bull;</span> <span style="color:#b03a2e">APP SU MISURA DA 499&euro;</span> <span>&bull;</span> <span style="color:#e67e00">PREVENTIVO GRATUITO</span> <span>&bull;</span> </span></div>
-      <p class="gbv-testo">Creiamo il tuo sito vetrina a <b>99&euro; una tantum</b> con 3 email personalizzate incluse, lo colleghiamo alla scheda Google e ai social e lo segnaliamo ai motori di ricerca. Gestione social a 99&euro;/mese, pacchetto completo a 150&euro;/mese.</p>
+      <p class="gbv-testo">Creiamo il tuo sito vetrina a <b>99&euro; per sempre</b> con 3 email personalizzate incluse, lo colleghiamo alla scheda Google e ai social e lo segnaliamo ai motori di ricerca. Gestione social a 99&euro;/mese, pacchetto completo a 150&euro;/mese.</p>
       <div class="gbv-serv"><div class="gbv-serv-t">COSA FACCIAMO PER TE</div><ul>
         <li>Sito vetrina professionale con i tuoi servizi e i tuoi contatti</li>
         <li>Gestione di Facebook e Instagram: post, locandine e sponsorizzate</li>
@@ -182,7 +183,7 @@
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-professionisti.jpg" alt="Locandina Sito per Professionisti: studi e consulenti online" loading="lazy">
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-ristorante.jpg" alt="Locandina Sito per Ristoranti: menu e prenotazioni online" loading="lazy">
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/blog.jpg" alt="Locandina Blog: articoli che ti fanno trovare su Google" loading="lazy">
-      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-sito.jpg" alt="Offerta Sito Web: il tuo sito vetrina a 99 euro una tantum" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-sito.jpg" alt="Offerta Sito Web: il tuo sito vetrina a 99 euro per sempre" loading="lazy">
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-social.jpg" alt="Offerta Gestione Social a 99 euro al mese" loading="lazy">
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-completo.jpg" alt="Offerta Pacchetto Completo sito e social a 150 euro al mese" loading="lazy">
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-app-vetrina.jpg" alt="Offerta App Vetrina per la tua attività" loading="lazy">
@@ -211,7 +212,7 @@
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-professionisti.jpg" alt="Locandina Sito per Professionisti: studi e consulenti online" loading="lazy">
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/sito-ristorante.jpg" alt="Locandina Sito per Ristoranti: menu e prenotazioni online" loading="lazy">
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/blog.jpg" alt="Locandina Blog: articoli che ti fanno trovare su Google" loading="lazy">
-      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-sito.jpg" alt="Offerta Sito Web: il tuo sito vetrina a 99 euro una tantum" loading="lazy">
+      <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-sito.jpg" alt="Offerta Sito Web: il tuo sito vetrina a 99 euro per sempre" loading="lazy">
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-social.jpg" alt="Offerta Gestione Social a 99 euro al mese" loading="lazy">
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-completo.jpg" alt="Offerta Pacchetto Completo sito e social a 150 euro al mese" loading="lazy">
       <img src="https://gianlucabisesisocialmediamanager.space/img/locandine/offerta-app-vetrina.jpg" alt="Offerta App Vetrina per la tua attività" loading="lazy">
@@ -269,31 +270,12 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){lb.classLis
 
 
 <footer>
-  <p>Quiz Patente B di Bisesi Gianluca — strumento gratuito di Gianluca Bisesi, attività «Siti Web &amp; Social Media Manager»</p>
+  <p>App quiz per tutte le patenti di Bisesi Gianluca — strumento gratuito di Gianluca Bisesi, attività «Siti Web &amp; Social Media Manager»</p>
   <p>Sito realizzato da Gianluca Bisesi</p>
   <p><a class="pulsante" href="https://gianlucabisesisocialmediamanager.space/#contatti">Scrivimi via email</a> <a class="pulsante pulsante-whatsapp" href="https://wa.me/393791607767?text=Buongiorno%2C%20vorrei%20informazioni" target="_blank" rel="noopener">Contattami su WhatsApp</a></p>
   <p><a href="privacy.html">Privacy</a> &middot; <a href="affermazioni.html">Le affermazioni vere</a></p>
 </footer>
 
-<!-- RETE VETRINA -->
-<div class="rete-vetrina" style="background:#111111;color:#eeeeee;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
-<strong>La nostra rete</strong><br>
-<a href="https://vetrinaoccasioni.site/" style="color:#ffb400">Vetrina Occasioni</a> &middot;
-<a href="https://vetrinaauto.space/" style="color:#ffb400">Vetrina Auto</a> &middot;
-<a href="https://vetrinaterminiimerese.fun/" style="color:#ffb400">Vetrina Termini Imerese</a> &middot;
-<a href="https://vetrinaoccasioni.github.io/vetrina-lavoro/" style="color:#ffb400">Vetrina Lavoro</a> &middot;
-<a href="https://vetrinaoccasioni.site/convertitore-file/" style="color:#ffb400">Convertitore File Bisesi Gianluca</a> &middot;
-<a href="https://vetrinaoccasioni.site/fumetti/" style="color:#ffb400">Fumetti Bisesi Gianluca</a> &middot;
-<a href="https://vetrinaoccasioni.site/editor-pdf/" style="color:#ffb400">Editor PDF Bisesi Gianluca</a> &middot;
-<a href="https://vetrinaoccasioni.site/assistenza-remota/" style="color:#ffb400">Assistenza Remota Bisesi Gianluca</a> &middot;
-<a href="https://vetrinaoccasioni.site/download/" style="color:#ffb400">Download Bisesi Gianluca</a> &middot;
-<a href="https://vetrinaoccasioni.site/pc-facile/" style="color:#ffb400">PC Facile Bisesi Gianluca</a> &middot;
-<a href="https://vetrinaoccasioni.site/video-organizer/" style="color:#ffb400">Video Organizer Bisesi Gianluca</a> &middot;
-<strong style="color:#ffffff">Quiz Patente B di Bisesi Gianluca</strong> &middot;
-<a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb400">Gianluca Bisesi Social Media Manager</a> &middot;
-<a href="https://sitoa99.it/" style="color:#ffb400">Sito a 99€</a> &middot;
-<a href="https://www.vetrina2027.it/" style="color:#ffb400">Siti Web &amp; Social Media Manager</a>
-</div>
 <script type="module" src="auth.js"></script>
 <script type="module" src="otp.js"></script>
 <script>
@@ -304,5 +286,8 @@ if ("serviceWorker" in navigator) {
 }
 </script>
 
+<script src="https://gianlucabisesisocialmediamanager.space/contatore.js" defer></script>
+<div class="installa-app" style="text-align:center;margin:18px auto;max-width:500px;padding:0 12px"><button type="button" id="btn-installa-app" style="background:linear-gradient(180deg,#f5c542,#d9a41c);color:#20303f;border:2px solid #c9a227;border-radius:999px;padding:10px 24px;font-weight:800;font-size:1rem;cursor:pointer;width:100%">📲 Scarica l'app sul cellulare</button><p id="installa-app-hint" style="display:none;font-size:.9rem;color:#445;margin-top:8px">Per installare: apri il menu del browser (⋮ oppure Condividi) e tocca «Installa app» o «Aggiungi a schermata Home».</p></div>
+<script src="installa-app.js" defer></script>
 </body>
 </html>
