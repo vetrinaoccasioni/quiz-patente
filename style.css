@@ -478,7 +478,7 @@ ul,ol{list-style-position:inside}
    Tutto il resto della home (testata, menu, tester, installa, benvenuto,
    sezioni, biglietto, pillole, rete, footer, chat) resta nascosto.
    Con la classe body.quiz-aperto (bottone Patente B) la schermata si chiude
-   e compare il contenuto del quiz B già presente nella pagina. */
+   e compare il contenuto del quiz B già presente nella pagina. Correzione 01/01/2027: il nascondimento dei contenuti in standalone vale SOLO per le pagine che contengono #schermata-app (index.html); le pagine quiz separate (quiz-a/c/d/cqc/b/am, quiz-cqc-merci/persone) non hanno quella schermata e senza :has() restavano vuote in standalone. */
 #schermata-app { display: none; }
 #btn-torna-scelta { display: none; }
 .schermata-domanda { color: var(--blu); font-size: 1.45rem; text-align: center; margin: 1rem 0 1.2rem; }
@@ -492,7 +492,7 @@ ul,ol{list-style-position:inside}
 @media (display-mode: standalone) {
   header, footer, .cf-bottone, .gbv-lb { display: none !important; }
   #schermata-app { display: block; }
-  body:not(.quiz-aperto) main > *:not(#schermata-app) { display: none !important; }
+  body:not(.quiz-aperto) main:has(> #schermata-app) > *:not(#schermata-app) { display: none !important; }
   body.quiz-aperto #schermata-app { display: none !important; }
   body.quiz-aperto #btn-torna-scelta { display: inline-block; }
 }
