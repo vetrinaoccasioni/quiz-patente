@@ -1,0 +1,797 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+   xmlns="http://www.w3.org/2000/svg" version="1.1"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   viewBox="0 0 500 500">
+  <defs id="defs1">
+	<switch id="text-E">
+		<text id="text-E-af" systemLanguage="af">O</text>
+		<text id="text-E-ar" systemLanguage="ar,arz" style="font-size:26px;font-weight:normal">والجنوب</text>
+		<text id="text-E-be" systemLanguage="be">У</text>
+		<text id="text-E-bg" systemLanguage="bg">И</text>
+		<text id="text-E-bs" systemLanguage="bs">I</text>
+		<text id="text-E-ca" systemLanguage="ca">E</text>
+		<text id="text-E-cs" systemLanguage="cs">V</text>
+		<text id="text-E-da" systemLanguage="da">Ø</text>
+		<text id="text-E-de" systemLanguage="de">O</text>
+		<text id="text-E-en" systemLanguage="en">E</text>
+		<text id="text-E-eo" systemLanguage="eo">Or</text>
+		<text id="text-E-es" systemLanguage="es">E</text>
+		<text id="text-E-eu" systemLanguage="eu">E</text>
+		<text id="text-E-fa" systemLanguage="fa" style="font-size:26px;font-weight:normal">شرق</text>
+		<text id="text-E-fr" systemLanguage="fr">E</text>
+		<text id="text-E-fur" systemLanguage="fur">E</text>
+		<text id="text-E-gl" systemLanguage="gl">L</text>
+		<text id="text-E-he" systemLanguage="he" style="font-size:26px;font-weight:normal">מזרח</text>
+		<text id="text-E-hr" systemLanguage="hr">I</text>
+		<text id="text-E-io" systemLanguage="io">E</text>
+		<text id="text-E-it" systemLanguage="it">E</text>
+		<text id="text-E-ja" systemLanguage="ja" style="font-size:26px;font-weight:normal">東</text>
+		<text id="text-E-ko" systemLanguage="ko" style="font-size:26px;font-weight:normal">동</text>
+		<text id="text-E-ku" systemLanguage="ku">Rh</text>
+		<text id="text-E-mk" systemLanguage="mk">И</text>
+		<text id="text-E-mn" systemLanguage="mn">З</text>
+		<text id="text-E-nb" systemLanguage="nb">Ø</text>
+		<text id="text-E-nl" systemLanguage="nl">O</text>
+		<text id="text-E-no" systemLanguage="no">Ø</text>
+		<text id="text-E-pl" systemLanguage="pl">W</text>
+		<text id="text-E-pt" systemLanguage="pt">L</text>
+		<text id="text-E-ro" systemLanguage="ro">E</text>
+		<text id="text-E-ru" systemLanguage="ru">В</text>
+		<text id="text-E-sk" systemLanguage="sk">V</text>
+		<text id="text-E-sl" systemLanguage="sl">V</text>
+		<text id="text-E-sr" systemLanguage="sr">И</text>
+		<text id="text-E-sv" systemLanguage="sv">Ö</text>
+		<text id="text-E-tr" systemLanguage="tr">D</text>
+		<text id="text-E-uk" systemLanguage="uk">Сх</text>
+		<text id="text-E-zh" systemLanguage="zh,zh-cn">東</text>
+		<text id="text-E-nolabel" systemLanguage="zxx"/>
+		<text id="text-E-other">E</text>
+	</switch>
+	<switch id="text-N">
+		<text id="text-N-ar" systemLanguage="ar,arz" style="font-size:26px;font-weight:normal">والشرق</text>
+		<text id="text-N-be" systemLanguage="be">П</text>
+		<text id="text-N-cs" systemLanguage="cs,sk,sl">S</text>
+		<text id="text-N-de" systemLanguage="de">N</text>
+		<text id="text-N-eo" systemLanguage="eo">No</text>
+		<text id="text-N-eu" systemLanguage="eu">I</text>
+		<text id="text-N-fa" systemLanguage="fa" style="font-size:26px;font-weight:normal">شمال</text>
+		<text id="text-N-he" systemLanguage="he" style="font-size:26px;font-weight:normal">צפון</text>
+		<text id="text-N-hr" systemLanguage="hr">S</text>
+		<text id="text-N-ja" systemLanguage="ja" style="font-size:26px;font-weight:normal">北</text>
+		<text id="text-N-ko" systemLanguage="ko" style="font-size:26px;font-weight:normal">북</text>
+		<text id="text-N-ku" systemLanguage="ku">Bk</text>
+		<text id="text-N-mn" systemLanguage="mn">Х</text>
+		<text id="text-N-pl" systemLanguage="pl">P</text>
+		<text id="text-N-ru" systemLanguage="bg,ru">С</text>
+		<text id="text-N-sr" systemLanguage="mk,sr">С</text>
+		<text id="text-N-tr" systemLanguage="tr">K</text>
+		<text id="text-N-uk" systemLanguage="uk">Пн</text>
+		<text id="text-N-zh" systemLanguage="zh,zh-cn">北</text>
+		<text id="text-N-nolabel" systemLanguage="zxx"/>
+		<text id="text-N-other">N</text>
+	</switch>
+	<switch id="text-S">
+		<text id="text-S-ar" systemLanguage="ar,arz" style="font-size:26px;font-weight:normal">والغرب</text>
+		<text id="text-S-be" systemLanguage="be">Пд</text>
+		<text id="text-S-cs" systemLanguage="cs,sk,sl">J</text>
+		<text id="text-S-de" systemLanguage="de">S</text>
+		<text id="text-S-eo" systemLanguage="eo">Su</text>
+		<text id="text-S-eu" systemLanguage="eu">H</text>
+		<text id="text-S-fa" systemLanguage="fa" style="font-size:26px;font-weight:normal">جنوب</text>
+		<text id="text-S-he" systemLanguage="he" style="font-size:26px;font-weight:normal">דרום</text>
+		<text id="text-S-hr" systemLanguage="hr">J</text>
+		<text id="text-S-ja" systemLanguage="ja" style="font-size:26px;font-weight:normal">南</text>
+		<text id="text-S-ko" systemLanguage="ko" style="font-size:26px;font-weight:normal">남</text>
+		<text id="text-S-ku" systemLanguage="ku">Bş</text>
+		<text id="text-S-mn" systemLanguage="mn">Ө</text>
+		<text id="text-S-nl" systemLanguage="nl">Z</text>
+		<text id="text-S-pl" systemLanguage="pl">Pd</text>
+		<text id="text-S-ru" systemLanguage="bg,ru">Ю</text>
+		<text id="text-S-sr" systemLanguage="mk,sr">Ј</text>
+		<text id="text-S-tr" systemLanguage="tr">G</text>
+		<text id="text-S-uk" systemLanguage="uk">Пд</text>
+		<text id="text-S-zh" systemLanguage="zh,zh-cn">南</text>
+		<text id="text-S-nolabel" systemLanguage="zxx"/>
+		<text id="text-S-other">S</text>
+	</switch>
+	<switch id="text-W">
+		<text id="text-W-ar" systemLanguage="ar,arz" style="font-size:26px;font-weight:normal">بزوايا</text>
+		<text id="text-W-cs" systemLanguage="cs,sk,sl">Z</text>
+		<text id="text-W-da" systemLanguage="da,nb,no,ro,sv">V</text>
+		<text id="text-W-de" systemLanguage="de">W</text>
+		<text id="text-W-es" systemLanguage="ca,es,fr,fur,gl,it,pt">O</text>
+		<text id="text-W-eo" systemLanguage="eo">Ok</text>
+		<text id="text-W-eu" systemLanguage="eu">M</text>
+		<text id="text-W-fa" systemLanguage="fa" style="font-size:26px;font-weight:normal">غرب</text>
+		<text id="text-W-he" systemLanguage="he" style="font-size:26px;font-weight:normal">מערב</text>
+		<text id="text-W-hr" systemLanguage="hr,pl">Z</text>
+		<text id="text-W-ja" systemLanguage="ja" style="font-size:26px;font-weight:normal">西</text>
+		<text id="text-W-ko" systemLanguage="ko" style="font-size:26px;font-weight:normal">서</text>
+		<text id="text-W-ku" systemLanguage="ku">Ra</text>
+		<text id="text-W-mn" systemLanguage="mn">Б</text>
+		<text id="text-W-ru" systemLanguage="be,bg,ru">З</text>
+		<text id="text-W-sr" systemLanguage="mk,sr">З</text>
+		<text id="text-W-tr" systemLanguage="tr">B</text>
+		<text id="text-W-uk" systemLanguage="uk">Зх</text>
+		<text id="text-W-zh" systemLanguage="zh,zh-cn">西</text>
+		<text id="text-W-nolabel" systemLanguage="zxx"/>
+		<text id="text-W-other">W</text>
+	</switch>
+	<switch id="text-NE">
+		<text id="text-NE-be" systemLanguage="be">ПУ</text>
+		<text id="text-NE-cs" systemLanguage="cs,sk,sl">SV</text>
+		<text id="text-NE-da" systemLanguage="da,nb,no">NØ</text>
+		<text id="text-NE-de" systemLanguage="af,de,nl">NO</text>
+		<text id="text-NE-eo" systemLanguage="eo">NoOr</text>
+		<text id="text-NE-eu" systemLanguage="eu">IE</text>
+		<text id="text-NE-hr" systemLanguage="hr">SI</text>
+		<text id="text-NE-ja" systemLanguage="ja" style="font-weight:normal">北東</text>
+		<text id="text-NE-ko" systemLanguage="ko" style="font-weight:normal">북동</text>
+		<text id="text-NE-ku" systemLanguage="ku">BkRh</text>
+		<text id="text-NE-mn" systemLanguage="mn">ЗХ</text>
+		<text id="text-NE-pl" systemLanguage="pl">PW</text>
+		<text id="text-NE-pt" systemLanguage="gl,pt">NL</text>
+		<text id="text-NE-ru" systemLanguage="ru">СВ</text>
+		<text id="text-NE-sr" systemLanguage="bg,mk,sr">СИ</text>
+		<text id="text-NE-sv" systemLanguage="sv">NÖ</text>
+		<text id="text-NE-tr" systemLanguage="tr">KD</text>
+		<text id="text-NE-uk" systemLanguage="uk">ПнСх</text>
+		<text id="text-NE-zh" systemLanguage="zh,zh-cn">東北</text>
+		<text id="text-NE-nolabel" systemLanguage="zxx"/>
+		<text id="text-NE-other">NE</text>
+	</switch>
+	<switch id="text-SE">
+		<text id="text-SE-be" systemLanguage="be">ПдУ</text>
+		<text id="text-SE-bg" systemLanguage="bg">ЮИ</text>
+		<text id="text-SE-cs" systemLanguage="cs,sk,sl">JV</text>
+		<text id="text-SE-da" systemLanguage="da,nb,no">SØ</text>
+		<text id="text-SE-de" systemLanguage="af,de">SO</text>
+		<text id="text-SE-eo" systemLanguage="eo">SuOr</text>
+		<text id="text-SE-eu" systemLanguage="eu">HE</text>
+		<text id="text-SE-hr" systemLanguage="hr">JI</text>
+		<text id="text-SE-ja" systemLanguage="ja" style="font-weight:normal">南東</text>
+		<text id="text-SE-ko" systemLanguage="ko" style="font-weight:normal">남동</text>
+		<text id="text-SE-ku" systemLanguage="ku">BşRh</text>
+		<text id="text-SE-mn" systemLanguage="mn">ЗӨ</text>
+		<text id="text-SE-nl" systemLanguage="nl">ZO</text>
+		<text id="text-SE-pl" systemLanguage="pl">PdW</text>
+		<text id="text-SE-pt" systemLanguage="gl,pt">SL</text>
+		<text id="text-SE-ru" systemLanguage="ru">ЮВ</text>
+		<text id="text-SE-sr" systemLanguage="mk,sr">ЈИ</text>
+		<text id="text-SE-sv" systemLanguage="sv">SÖ</text>
+		<text id="text-SE-tr" systemLanguage="tr">GD</text>
+		<text id="text-SE-uk" systemLanguage="uk">ПдСх</text>
+		<text id="text-SE-zh" systemLanguage="zh,zh-cn">東南</text>
+		<text id="text-SE-nolabel" systemLanguage="zxx"/>
+		<text id="text-SE-other">SE</text>
+	</switch>
+	<switch id="text-SW">
+		<text id="text-SW-be" systemLanguage="be">ПдЗ</text>
+		<text id="text-SW-cs" systemLanguage="cs,sk,sl">JZ</text>
+		<text id="text-SW-da" systemLanguage="da,nb,no,ro,sv">SV</text>
+		<text id="text-SW-de" systemLanguage="de">SW</text>
+		<text id="text-SW-es" systemLanguage="ca,es,fr,fur,gl,it,pt">SO</text>
+		<text id="text-SW-eo" systemLanguage="eo">SuOk</text>
+		<text id="text-SW-eu" systemLanguage="eu">HM</text>
+		<text id="text-SW-hr" systemLanguage="hr">JZ</text>
+		<text id="text-SW-ja" systemLanguage="ja" style="font-weight:normal">南西</text>
+		<text id="text-SW-ko" systemLanguage="ko" style="font-weight:normal">남서</text>
+		<text id="text-SW-ku" systemLanguage="ku">BşRa</text>
+		<text id="text-SW-mn" systemLanguage="mn">БУ</text>
+		<text id="text-SW-nl" systemLanguage="nl">ZW</text>
+		<text id="text-SW-pl" systemLanguage="pl">PdZ</text>
+		<text id="text-SW-ru" systemLanguage="bg,ru">ЮЗ</text>
+		<text id="text-SW-sr" systemLanguage="mk,sr">ЈЗ</text>
+		<text id="text-SW-tr" systemLanguage="tr">GB</text>
+		<text id="text-SW-uk" systemLanguage="uk">ПдЗх</text>
+		<text id="text-SW-zh" systemLanguage="zh,zh-cn">西南</text>
+		<text id="text-SW-nolabel" systemLanguage="zxx"/>
+		<text id="text-SW-other">SW</text>
+	</switch>
+	<switch id="text-NW">
+		<text id="text-NW-be" systemLanguage="be">ПЗ</text>
+		<text id="text-NW-cs" systemLanguage="cs,sk,sl">SZ</text>
+		<text id="text-NW-da" systemLanguage="da,nb,no,ro,sv">NV</text>
+		<text id="text-NW-de" systemLanguage="de">NW</text>
+		<text id="text-NW-eo" systemLanguage="eo">NoOk</text>
+		<text id="text-NW-es" systemLanguage="ca,es,fr,fur,gl,it,pt">NO</text>
+		<text id="text-NW-eu" systemLanguage="eu">IM</text>
+		<text id="text-NW-hr" systemLanguage="hr">SZ</text>
+		<text id="text-NW-ja" systemLanguage="ja" style="font-weight:normal">北西</text>
+		<text id="text-NW-ko" systemLanguage="ko" style="font-weight:normal">북서</text>
+		<text id="text-NW-ku" systemLanguage="ku">BkRa</text>
+		<text id="text-NW-mn" systemLanguage="mn">БХ</text>
+		<text id="text-NW-pl" systemLanguage="pl">PZ</text>
+		<text id="text-NW-ru" systemLanguage="bg,ru">СЗ</text>
+		<text id="text-NW-sr" systemLanguage="mk,sr">СЗ</text>
+		<text id="text-NW-tr" systemLanguage="tr">KB</text>
+		<text id="text-NW-uk" systemLanguage="uk">ПнЗх</text>
+		<text id="text-NW-zh" systemLanguage="zh,zh-cn">西北</text>
+		<text id="text-NW-nolabel" systemLanguage="zxx"/>
+		<text id="text-NW-other">NW</text>
+	</switch>
+	<switch id="text-NNE">
+		<text id="text-NNE-be" systemLanguage="be">ППУ</text>
+		<text id="text-NNE-cs" systemLanguage="cs,sk,sl">SSV</text>
+		<text id="text-NNE-da" systemLanguage="da,nb,no">NNØ</text>
+		<text id="text-NNE-de" systemLanguage="af,de,nl">NNO</text>
+		<text id="text-NNE-eo" systemLanguage="eo">NoNoOr</text>
+		<text id="text-NNE-eu" systemLanguage="eu">IIE</text>
+		<text id="text-NNE-ja" systemLanguage="ja" style="font-weight:normal">北北東</text>
+		<text id="text-NNE-ko" systemLanguage="ko" style="font-weight:normal">북북동</text>
+		<text id="text-NNE-ku" systemLanguage="ku">Bk-BkRh</text>
+		<text id="text-NNE-pl" systemLanguage="pl">PPW</text>
+		<text id="text-NNE-pt" systemLanguage="gl,pt">NNL</text>
+		<text id="text-NNE-ru" systemLanguage="ru">ССВ</text>
+		<text id="text-NNE-sr" systemLanguage="bg,mk,sr">ССИ</text>
+		<text id="text-NNE-sv" systemLanguage="sv">NNÖ</text>
+		<text id="text-NNE-tr" systemLanguage="tr">KKD</text>
+		<text id="text-NNE-uk" systemLanguage="uk">ПнПнСх</text>
+		<text id="text-NNE-zh" systemLanguage="zh,zh-cn"></text>
+		<text id="text-NNE-nolabel" systemLanguage="zxx"/>
+		<text id="text-NNE-other">NNE</text>
+	</switch>
+	<switch id="text-ENE">
+		<text id="text-ENE-be" systemLanguage="be">УПУ</text>
+		<text id="text-ENE-cs" systemLanguage="cs,sk,sl">VSV</text>
+		<text id="text-ENE-da" systemLanguage="da,nb,no">ØNØ</text>
+		<text id="text-ENE-de" systemLanguage="af,de,nl">ONO</text>
+		<text id="text-ENE-eo" systemLanguage="eo">OrNoOr</text>
+		<text id="text-ENE-eu" systemLanguage="eu">EIE</text>
+		<text id="text-ENE-ja" systemLanguage="ja" style="font-weight:normal">東北東</text>
+		<text id="text-ENE-ko" systemLanguage="ko" style="font-weight:normal">동북동</text>
+		<text id="text-ENE-ku" systemLanguage="ku">Rh-BkRh</text>
+		<text id="text-ENE-pl" systemLanguage="pl">WPW</text>
+		<text id="text-ENE-pt" systemLanguage="gl,pt">LNL</text>
+		<text id="text-ENE-ru" systemLanguage="ru">ВСВ</text>
+		<text id="text-ENE-sr" systemLanguage="bg,mk,sr">ИСИ</text>
+		<text id="text-ENE-sv" systemLanguage="sv">ÖNÖ</text>
+		<text id="text-ENE-tr" systemLanguage="tr">DKD</text>
+		<text id="text-ENE-uk" systemLanguage="uk">СхПнСх</text>
+		<text id="text-ENE-zh" systemLanguage="zh,zh-cn"></text>
+		<text id="text-ENE-nolabel" systemLanguage="zxx"/>
+		<text id="text-ENE-other">ENE</text>
+	</switch>
+	<switch id="text-ESE">
+		<text id="text-ESE-be" systemLanguage="be">УПдУ</text>
+		<text id="text-ESE-bg" systemLanguage="bg">ИЮИ</text>
+		<text id="text-ESE-cs" systemLanguage="cs,sk,sl">VJV</text>
+		<text id="text-ESE-da" systemLanguage="da,nb,no">ØSØ</text>
+		<text id="text-ESE-de" systemLanguage="af,de">OSO</text>
+		<text id="text-ESE-eo" systemLanguage="eo">OrSuOr</text>
+		<text id="text-ESE-eu" systemLanguage="eu">EHE</text>
+		<text id="text-ESE-ja" systemLanguage="ja" style="font-weight:normal">東南東</text>
+		<text id="text-ESE-ko" systemLanguage="ko" style="font-weight:normal">동남동</text>
+		<text id="text-ESE-ku" systemLanguage="ku">Rh-BşRh</text>
+		<text id="text-ESE-nl" systemLanguage="nl">OZO</text>
+		<text id="text-ESE-pl" systemLanguage="pl">WPdW</text>
+		<text id="text-ESE-pt" systemLanguage="gl,pt">LSL</text>
+		<text id="text-ESE-ru" systemLanguage="ru">ВЮВ</text>
+		<text id="text-ESE-sr" systemLanguage="mk,sr">ИЈИ</text>
+		<text id="text-ESE-sv" systemLanguage="sv">ÖSÖ</text>
+		<text id="text-ESE-tr" systemLanguage="tr">DGD</text>
+		<text id="text-ESE-uk" systemLanguage="uk">СхПдСх</text>
+		<text id="text-ESE-zh" systemLanguage="zh,zh-cn"></text>
+		<text id="text-ESE-nolabel" systemLanguage="zxx"/>
+		<text id="text-ESE-other">ESE</text>
+	</switch>
+	<switch id="text-SSE">
+		<text id="text-SSE-be" systemLanguage="be">ПдПдУ</text>
+		<text id="text-SSE-bg" systemLanguage="bg">ЮЮИ</text>
+		<text id="text-SSE-cs" systemLanguage="cs,sk,sl">JJV</text>
+		<text id="text-SSE-da" systemLanguage="da,nb,no">SSØ</text>
+		<text id="text-SSE-de" systemLanguage="af,de">SSO</text>
+		<text id="text-SSE-eo" systemLanguage="eo">SuSuOr</text>
+		<text id="text-SSE-eu" systemLanguage="eu">HHE</text>
+		<text id="text-SSE-ja" systemLanguage="ja" style="font-weight:normal">南南東</text>
+		<text id="text-SSE-ko" systemLanguage="ko" style="font-weight:normal">남남동</text>
+		<text id="text-SSE-ku" systemLanguage="ku">Bş-BşRh</text>
+		<text id="text-SSE-nl" systemLanguage="nl">ZZO</text>
+		<text id="text-SSE-pl" systemLanguage="pl">PdPdW</text>
+		<text id="text-SSE-pt" systemLanguage="gl,pt">SSL</text>
+		<text id="text-SSE-ru" systemLanguage="ru">ЮЮВ</text>
+		<text id="text-SSE-sr" systemLanguage="mk,sr">ЈЈИ</text>
+		<text id="text-SSE-sv" systemLanguage="sv">SSÖ</text>
+		<text id="text-SSE-tr" systemLanguage="tr">GGD</text>
+		<text id="text-SSE-uk" systemLanguage="uk">ПдПдСх</text>
+		<text id="text-SSE-zh" systemLanguage="zh,zh-cn"></text>
+		<text id="text-SSE-nolabel" systemLanguage="zxx"/>
+		<text id="text-SSE-other">SSE</text>
+	</switch>
+	<switch id="text-SSW">
+		<text id="text-SSW-be" systemLanguage="be">ПдПдЗ</text>
+		<text id="text-SSW-cs" systemLanguage="cs,sk,sl">JJZ</text>
+		<text id="text-SSW-da" systemLanguage="da,nb,no,ro,sv">SSV</text>
+		<text id="text-SSW-de" systemLanguage="de">SSW</text>
+		<text id="text-SSW-eo" systemLanguage="eo">SuSuOk</text>
+		<text id="text-SSW-es" systemLanguage="ca,es,fr,fur,gl,it,pt">SSO</text>
+		<text id="text-SSW-eu" systemLanguage="eu">HHM</text>
+		<text id="text-SSW-ja" systemLanguage="ja" style="font-weight:normal">南南西</text>
+		<text id="text-SSW-ko" systemLanguage="ko" style="font-weight:normal">남남서</text>
+		<text id="text-SSW-ku" systemLanguage="ku">Bş-BşRa</text>
+		<text id="text-SSW-nl" systemLanguage="nl">ZZW</text>
+		<text id="text-SSW-pl" systemLanguage="pl">PdPdZ</text>
+		<text id="text-SSW-ru" systemLanguage="ru">ЮЮЗ</text>
+		<text id="text-SSW-sr" systemLanguage="mk,sr">ЈЈЗ</text>
+		<text id="text-SSW-tr" systemLanguage="tr">GGB</text>
+		<text id="text-SSW-uk" systemLanguage="uk">ПдПдЗх</text>
+		<text id="text-SSW-zh" systemLanguage="zh,zh-cn"></text>
+		<text id="text-SSW-nolabel" systemLanguage="zxx"/>
+		<text id="text-SSW-other">SSW</text>
+	</switch>
+	<switch id="text-WSW">
+		<text id="text-WSW-be" systemLanguage="be">ЗПдЗ</text>
+		<text id="text-WSW-cs" systemLanguage="cs,sk,sl">ZJZ</text>
+		<text id="text-WSW-da" systemLanguage="da,nb,no,ro,sv">VSV</text>
+		<text id="text-WSW-de" systemLanguage="de">WSW</text>
+		<text id="text-WSW-eo" systemLanguage="eo">OkSuOk</text>
+		<text id="text-WSW-es" systemLanguage="ca,es,fr,fur,gl,it,pt">OSO</text>
+		<text id="text-WSW-eu" systemLanguage="eu">MHM</text>
+		<text id="text-WSW-ja" systemLanguage="ja" style="font-weight:normal">西南西</text>
+		<text id="text-WSW-ko" systemLanguage="ko" style="font-weight:normal">서남서</text>
+		<text id="text-WSW-ku" systemLanguage="ku">Ra-BşRa</text>
+		<text id="text-WSW-nl" systemLanguage="nl">WZW</text>
+		<text id="text-WSW-pl" systemLanguage="pl">ZPdZ</text>
+		<text id="text-WSW-ru" systemLanguage="ru">ЗЮЗ</text>
+		<text id="text-WSW-sr" systemLanguage="mk,sr">ЗЈЗ</text>
+		<text id="text-WSW-tr" systemLanguage="tr">BGB</text>
+		<text id="text-WSW-uk" systemLanguage="uk">ЗхПдЗх</text>
+		<text id="text-WSW-zh" systemLanguage="zh,zh-cn"></text>
+		<text id="text-WSW-nolabel" systemLanguage="zxx"/>
+		<text id="text-WSW-other">WSW</text>
+	</switch>
+	<switch id="text-WNW">
+		<text id="text-WNW-be" systemLanguage="be">ЗПЗ</text>
+		<text id="text-WNW-cs" systemLanguage="cs,sk,sl">ZSZ</text>
+		<text id="text-WNW-da" systemLanguage="da,nb,no,ro,sv">VNV</text>
+		<text id="text-WNW-de" systemLanguage="de">WNW</text>
+		<text id="text-WNW-es" systemLanguage="ca,es,fr,fur,gl,it,pt">ONO</text>
+		<text id="text-WNW-eo" systemLanguage="eo">OkNoOk</text>
+		<text id="text-WNW-eu" systemLanguage="eu">MIM</text>
+		<text id="text-WNW-ja" systemLanguage="ja" style="font-weight:normal">西北西</text>
+		<text id="text-WNW-ko" systemLanguage="ko" style="font-weight:normal">서북서</text>
+		<text id="text-WNW-ku" systemLanguage="ku">Ra-BkRa</text>
+		<text id="text-WNW-pl" systemLanguage="pl">ZPZ</text>
+		<text id="text-WNW-ru" systemLanguage="ru">ЗСЗ</text>
+		<text id="text-WNW-sr" systemLanguage="mk,sr">ЗСЗ</text>
+		<text id="text-WNW-tr" systemLanguage="tr">BKB</text>
+		<text id="text-WNW-uk" systemLanguage="uk">ЗхПнЗх</text>
+		<text id="text-WNW-zh" systemLanguage="zh,zh-cn"></text>
+		<text id="text-WNW-nolabel" systemLanguage="zxx"/>
+		<text id="text-WNW-other">WNW</text>
+	</switch>
+	<switch id="text-NNW">
+		<text id="text-NNW-be" systemLanguage="be">ППЗ</text>
+		<text id="text-NNW-cs" systemLanguage="cs,sk,sl">SSZ</text>
+		<text id="text-NNW-da" systemLanguage="da,nb,no,ro,sv">NNV</text>
+		<text id="text-NNW-de" systemLanguage="de">NNW</text>
+		<text id="text-NNW-eo" systemLanguage="eo">NoNoOk</text>
+		<text id="text-NNW-es" systemLanguage="ca,es,fr,fur,gl,it,pt">NNO</text>
+		<text id="text-NNW-eu" systemLanguage="eu">IIM</text>
+		<text id="text-NNW-ja" systemLanguage="ja" style="font-weight:normal">北北西</text>
+		<text id="text-NNW-ko" systemLanguage="ko" style="font-weight:normal">북북서</text>
+		<text id="text-NNW-ku" systemLanguage="ku">Bk-BkRa</text>
+		<text id="text-NNW-pl" systemLanguage="pl">PPZ</text>
+		<text id="text-NNW-ru" systemLanguage="ru">ССЗ</text>
+		<text id="text-NNW-sr" systemLanguage="mk,sr">ССЗ</text>
+		<text id="text-NNW-tr" systemLanguage="tr">KKB</text>
+		<text id="text-NNW-uk" systemLanguage="uk">ПнПнЗх</text>
+		<text id="text-NNW-zh" systemLanguage="zh,zh-cn"></text>
+		<text id="text-NNW-nolabel" systemLanguage="zxx"/>
+		<text id="text-NNW-other">NNW</text>
+	</switch>
+	<linearGradient
+       id="linearGradient2847">
+		<stop
+			id="stop2849"
+			style="stop-color: rgb(128, 102, 0); stop-opacity: 1;"
+			offset="0" />
+		<stop
+			id="stop10925"
+			style="stop-color: rgb(105, 54, 3); stop-opacity: 1;"
+			offset="0.21818182" />
+		<stop
+			id="stop2851"
+			style="stop-color: rgb(83, 7, 7); stop-opacity: 1;"
+			offset="1" />
+	</linearGradient>
+	<linearGradient
+       id="linearGradient3754">
+		<stop
+			id="stop3756"
+			style="stop-color: rgb(255, 225, 101); stop-opacity: 1;"
+			offset="0" />
+		<stop
+			id="stop11820"
+			style="stop-color: rgb(255, 102, 0); stop-opacity: 1;"
+			offset="0.32727271" />
+		<stop
+			id="stop3758"
+			style="stop-color: rgb(191, 0, 0); stop-opacity: 1;"
+			offset="1" />
+	</linearGradient>
+	<radialGradient
+       id="radialGradient2906"
+       xlink:href="#linearGradient2900"
+       gradientUnits="userSpaceOnUse"
+       cx="1410.802"
+       cy="1410.802"
+       fx="1410.802"
+       fy="1410.802"
+       r="771.03271" />
+	<linearGradient
+       id="linearGradient2900">
+		<stop
+			id="stop2902"
+			style="stop-color: rgb(83, 89, 177); stop-opacity: 1;"
+			offset="0" />
+		<stop
+			id="stop4679"
+			style="stop-color: rgb(74, 133, 211); stop-opacity: 0.364583;"
+			offset="0.63636363" />
+		<stop
+			id="stop2904"
+			style="stop-color: rgb(99, 182, 209); stop-opacity: 0;"
+			offset="1" />
+	</linearGradient>
+	<linearGradient
+       id="linearGradient-main-r"
+       gradientTransform="matrix(0.17842243,0,0,0.17842243,1.0658837,549.45936)"
+       xlink:href="#linearGradient-main-r-x"
+       gradientUnits="userSpaceOnUse"
+       x1="1460.7534"
+       y1="1418.5093"
+       x2="1460.7534"
+       y2="352.69614" />
+	<linearGradient
+       id="linearGradient-main-r-x">
+		<stop
+			id="stop2849-0"
+			style="stop-color: rgb(128, 102, 0); stop-opacity: 1;"
+			offset="0" />
+		<stop
+			id="stop10925-9"
+			offset="0.21818182"
+			style="stop-color: rgb(105, 54, 3); stop-opacity: 1;" />
+		<stop
+			id="stop2851-4"
+			style="stop-color: rgb(83, 7, 7); stop-opacity: 1;"
+			offset="1" />
+	</linearGradient>
+	<linearGradient
+       id="linearGradient-main-l"
+       gradientTransform="matrix(0.17842243,0,0,0.17842243,1.0658837,549.45936)"
+       xlink:href="#linearGradient-main-l-x"
+       gradientUnits="userSpaceOnUse"
+       x1="1417.4907"
+       y1="1415.9645"
+       x2="1417.4907"
+       y2="352.99988" />
+	<linearGradient
+       id="linearGradient-main-l-x">
+		<stop
+			id="stop3756-2"
+			style="stop-color: rgb(255, 225, 101); stop-opacity: 1;"
+			offset="0" />
+		<stop
+			id="stop11820-4"
+			style="stop-color: rgb(255, 102, 0); stop-opacity: 1;"
+			offset="0.32727271" />
+		<stop
+			id="stop3758-5"
+			style="stop-color: rgb(191, 0, 0); stop-opacity: 1;"
+			offset="1" />
+	</linearGradient>
+	<radialGradient
+       id="radialGradient2906-5"
+       xlink:href="#linearGradient2900-1"
+       gradientUnits="userSpaceOnUse"
+       cx="1410.802"
+       cy="1410.802"
+       fx="1410.802"
+       fy="1410.802"
+       r="771.03271" />
+	<linearGradient
+       id="linearGradient2900-1">
+		<stop
+			id="stop2902-7"
+			style="stop-color: rgb(83, 89, 177); stop-opacity: 1;"
+			offset="0" />
+		<stop
+			id="stop4679-1"
+			style="stop-color: rgb(74, 133, 211); stop-opacity: 0.364583;"
+			offset="0.63636363" />
+		<stop
+			id="stop2904-1"
+			style="stop-color: rgb(99, 182, 209); stop-opacity: 0;"
+			offset="1" />
+	</linearGradient>
+	<radialGradient
+       id="radialGradient2990-5"
+       xlink:href="#linearGradient2900-1"
+       gradientUnits="userSpaceOnUse"
+       r="771.03271"
+       fy="1410.802"
+       fx="1410.802"
+       cy="1410.802"
+       cx="1410.802" />
+  </defs>
+  <defs id="defs4">
+	<clipPath id="clipPath4492">
+		<rect id="rect4494"
+			width="473.9017" height="520.25348" rx="14.027598" ry="14.233538" x="67.088997" y="142.00926"
+			style="opacity:0.5;color:#000000;fill:none;stroke:#666666;stroke-width:2.01859879;stroke-linecap:round"/>
+	</clipPath>
+	<pattern id="pattern4866"
+		style="fill:none;stroke:#808080;stroke-width:1.5px;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;enable-background:accumulate"
+		patternTransform="translate(554.69818,326.33963)" height="29.508179" width="270.59375" patternUnits="userSpaceOnUse">
+		<rect id="rect4854"
+			style="fill:none;stroke:none"
+			width="270.59375" height="29.508179" x="0" y="0"/>
+		<path id="path4856"
+			d="m 0.83217885,0.75341987 268.99999115,0"/>
+		<path id="path4858"
+			d="m 0.83217885,7.7534199 268.99999115,0"/>
+		<path id="path4860"
+			d="m 0.83217885,14.75342 268.99999115,0"/>
+		<path id="path4862"
+			d="m 0.83217885,21.75342 268.99999115,0"/>
+		<path id="path4864"
+			style="fill:none;stroke:none;stroke-width:1.5px;enable-background:accumulate"
+			d="m 0.83217885,28.75342 268.99999115,0"/>
+	</pattern>
+  </defs>
+<style id="style_css_sheet" type="text/css">
+text[systemLanguage="ar,arz" i] { direction:rtl;font-family:AlNile; }
+text[systemLanguage="fa" i] { direction:rtl;font-family:AlNile; }
+text[systemLanguage="he" i] { direction:rtl;font-family:AlNile; }
+text[systemLanguage="be" i] { font-family:DejaVuSans-Oblique; }
+text[systemLanguage="be-tarask" i] { font-family:DejaVuSans-Oblique; }
+text[systemLanguage="bg" i] { font-family:DejaVuSans-Oblique; }
+text[systemLanguage="mk" i] { font-family:DejaVuSans-Oblique; }
+text[systemLanguage="ru" i] { font-family:DejaVuSans-Oblique; }
+text[systemLanguage="sr" i] { font-family:DejaVuSans-Oblique; }
+text[systemLanguage="sr-cyrl" i] { font-family:DejaVuSans-Oblique; }
+text[systemLanguage="uk" i] { font-family:DejaVuSans-Oblique; }
+text[systemLanguage="ja" i] { font-family:AlNile; }
+text[systemLanguage="ko" i] { font-family:AlNile; }
+text[systemLanguage="zh,zh-cn" i] { font-family:Noto Sans CJK SC; }
+</style>
+  <g
+     id="layer1"
+     transform="translate(-4,-552.36218)">
+    <path
+       id="background"
+       style="fill:url(#radialGradient2990-5);fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(0.24178737,0,0,0.24178737,-88.329629,460.06384)"
+       d="m 2180.9847,1410.802 a 770.18274,770.18274 0 1 1 -1540.36544,0 770.18274,770.18274 0 1 1 1540.36544,0 z" />
+    <g
+       id="g_4"
+       style="fill-rule:evenodd;stroke:#1f1a17;stroke-linejoin:round;stroke-width:4px"
+       transform="matrix(0.17842243,0,0,0.17842243,1.0658917,549.45937)">
+      <path
+         id="path_nnw-l"
+         style="fill:#ffdd55"
+         d="m 1102,654 361,656 -45,108 -108,-45 -208,-719 z"
+         class="fil0 str0" />
+      <path
+         id="path_sso-r"
+         style="fill:#ffdd55"
+         d="m 1734,2182 -208,-719 -108,-45 -45,108 361,656 z"
+         class="fil0 str0" />
+      <path
+         id="path_wsw-r"
+         style="fill:#ffdd55"
+         d="m 654,1734 656,-361 108,45 -45,108 -719,208 z"
+         class="fil0 str0" />
+      <path
+         id="path_ono-l"
+         style="fill:#ffdd55"
+         d="m 2182,1102 -719,208 -45,108 108,45 656,-361 z"
+         class="fil0 str0" />
+      <path
+         id="path_sso-l"
+         style="fill:#aa8800"
+         d="m 1418,1418 316,764 -208,-719 -108,-45 z"
+         class="fil1 str0" />
+      <path
+         id="path_ono-r"
+         style="fill:#aa8800"
+         d="m 1418,1418 764,-316 -656,361 -108,-45 z"
+         class="fil1 str0" />
+      <path
+         id="path_nnw-r"
+         style="fill:#aa8800"
+         d="m 1418,1418 -316,-764 361,656 -45,108 z"
+         class="fil1 str0" />
+      <path
+         id="path_wsw-l"
+         style="fill:#aa8800"
+         d="m 1418,1418 -764,316 719,-208 45,-108 z"
+         class="fil1 str0" />
+    </g>
+    <g
+       id="g_3"
+       style="fill-rule:evenodd;stroke:#1f1a17;stroke-linejoin:round;stroke-width:4px"
+       transform="matrix(0.17842243,0,0,0.17842243,1.0658917,549.45937)">
+      <path
+         id="path_wnw-l"
+         style="fill:#ffdd55"
+         d="m 654,1102 719,208 45,108 -108,45 -656,-361 z"
+         class="fil0 str0" />
+      <path
+         id="path_oso-r"
+         style="fill:#ffdd55"
+         d="m 2182,1734 -656,-361 -108,45 45,108 719,208 z"
+         class="fil0 str0" />
+      <path
+         id="path_ssw-r"
+         style="fill:#ffdd55"
+         d="m 1102,2182 208,-719 108,-45 45,108 -361,656 z"
+         class="fil0 str0" />
+      <path
+         id="path_nno-l"
+         style="fill:#ffdd55"
+         d="m 1734,654 -361,656 45,108 108,-45 208,-719 z"
+         class="fil0 str0" />
+      <path
+         id="path_oso-l"
+         style="fill:#aa8800"
+         d="m 1418,1418 764,316 -656,-361 -108,45 z"
+         class="fil1 str0" />
+      <path
+         id="path_nno-r"
+         style="fill:#aa8800"
+         d="m 1418,1418 316,-764 -208,719 -108,45 z"
+         class="fil1 str0" />
+      <path
+         id="path_wnw-r"
+         style="fill:#aa8800"
+         d="m 1418,1418 -764,-316 719,208 45,108 z"
+         class="fil1 str0" />
+      <path
+         id="path_ssw-l"
+         style="fill:#aa8800"
+         d="m 1418,1418 -316,764 361,-656 -45,-108 z"
+         class="fil1 str0" />
+    </g>
+    <g
+       id="g_2"
+       style="fill-rule:evenodd;stroke:#1f1a17;stroke-linejoin:round;stroke-width:4px"
+       transform="matrix(0.17842243,0,0,0.17842243,1.0658917,549.45937)">
+      <path
+         id="path_no-l"
+         style="fill:#ffdd55"
+         d="m 2086,750 -534,668 -134,0 0,-134 668,-534 z"
+         class="fil0 str0" />
+      <path
+         id="path_sw-r"
+         style="fill:#ffdd55"
+         d="m 750,2086 668,-534 0,-134 -134,0 -534,668 z"
+         class="fil0 str0" />
+      <path
+         id="path_nw-r"
+         style="fill:#ffdd55"
+         d="m 750,750 668,534 0,134 -134,0 -534,-668 z"
+         class="fil0 str0" />
+      <path
+         id="path_so-l"
+         style="fill:#ffdd55"
+         d="m 2086,2086 -534,-668 -134,0 0,134 668,534 z"
+         class="fil0 str0" />
+      <path
+         id="path_sw-l"
+         style="fill:#806600"
+         d="m 1418,1418 -668,668 668,-534 0,-134 z"
+         class="fil1 str0" />
+      <path
+         id="path_so-r"
+         style="fill:#aa8800"
+         d="m 1418,1418 668,668 -668,-534 0,-134 z"
+         class="fil1 str0" />
+      <path
+         id="path_no-r"
+         style="fill:#806600"
+         d="m 1418,1418 668,-668 -534,668 -134,0 z"
+         class="fil1 str0" />
+      <path
+         id="path_nw-l"
+         style="fill:#aa8800"
+         d="m 1418,1418 -668,-668 534,668 134,0 z"
+         class="fil1 str0" />
+    </g>
+    <g
+       id="g_1"
+       style="fill-rule:evenodd;stroke:#1f1a17;stroke-width:0.71368968px">
+		<path
+		   id="path_n-l"
+		   style="fill:url(#linearGradient-main-l);fill-opacity:1"
+		   d="m 254.06889,612.79932 18.91277,170.75027 -18.91277,18.91278 -18.91277,-18.91278 18.91277,-170.75027 z"
+		   class="fil0 str0" />
+		<path
+		   id="path_s-r"
+		   style="fill:#fafbfb"
+		   d="m 254.06889,992.12547 18.91277,-170.75033 -18.91277,-18.91277 -18.91277,18.91277 18.91277,170.75033 z"
+		   class="fil0 str0" />
+		<path
+		   id="path_w-r"
+		   style="fill:#f5ff5d;fill-opacity:1"
+		   d="M 64.405852,802.46237 235.15612,783.54959 254.06889,802.46237 235.15612,821.37514 64.405852,802.46237 z"
+		   class="fil0 str0" />
+		<path
+		   id="path_o-l"
+		   style="fill:#ffdd55"
+		   d="m 443.73193,802.46237 -170.75027,-18.91278 -18.91277,18.91278 18.91277,18.91277 170.75027,-18.91277 z"
+		   class="fil0 str0" />
+		<path
+		   id="path_s-l"
+		   style="fill:#969594"
+		   d="m 254.06889,802.46237 0,189.6631 18.91277,-170.75033 -18.91277,-18.91277 z"
+		   class="fil1 str0" />
+		<path
+		   id="path_o-r"
+		   style="fill:#806600"
+		   d="m 254.06889,802.46237 189.66304,0 -170.75027,18.91277 -18.91277,-18.91277 z"
+		   class="fil1 str0" />
+		<path
+		   id="path_n-r"
+		   style="fill:url(#linearGradient-main-r);fill-opacity:1"
+		   d="m 254.06889,802.46237 0,-189.66305 18.91277,170.75027 -18.91277,18.91278 z"
+		   class="fil1 str0" />
+		<path
+		   id="path_w-l"
+		   style="fill:#806600"
+		   d="m 254.06889,802.46237 -189.663038,0 170.750268,18.91277 18.91277,-18.91277 z"
+		   class="fil1 str0" />
+    </g>
+    <g
+       id="g_s"
+       style="fill-rule:evenodd;fill-opacity:1;stroke:#1f1a17;stroke-width:4px"
+       transform="matrix(0.17842243,0,0,0.17842243,1.0658917,549.45937)">
+      <path
+         id="path_s_l"
+         style="fill:#786721"
+         d="m 1418,2481 -106,-957 106,-106 106,106 -106,957 z"
+         class="fil4 str0" />
+      <path
+         id="path_s_r"
+         style="fill:#ffdd55"
+         d="m 1418,1418 0,1063 -106,-957 106,-106 z"
+         class="fil5 str0" />
+    </g>
+  </g>
+	<g id="text-elements"
+		style="fill:#1f1a17;font-family:Arial;text-anchor:middle"
+		transform="translate(250,250)">
+		<g style="font-size:36px;font-weight:bold">
+			<use xlink:href="#text-N" transform="translate(0,12)rotate(-90)translate(220,0)rotate(90)"/>
+			<switch>
+				<use xlink:href="#text-W" transform="translate(12,0)rotate(180)translate(220,0)rotate(90)" systemLanguage="ar,arz,fa,he"/>
+				<use xlink:href="#text-W" transform="translate(0,12)rotate(180)translate(220,0)rotate(180)"/>
+			</switch>
+			<use xlink:href="#text-S" transform="translate(0,12)rotate(90)translate(220,0)rotate(-90)"/>
+			<switch>
+				<use xlink:href="#text-E" transform="translate(-12,0)rotate(0)translate(220,0)rotate(90)" systemLanguage="ar,arz,fa,he"/>
+				<use xlink:href="#text-E" transform="translate(0,12)rotate(0)translate(220,0)rotate(0)"/>
+			</switch>
+	 	</g>
+		<g style="font-size:26px;font-weight:normal" transform="translate(0,12)">
+			<use xlink:href="#text-NE" transform="rotate(-45)translate(200,0)rotate(45)"/>
+			<use xlink:href="#text-NW" transform="rotate(-135)translate(200,0)rotate(135)"/>
+			<use xlink:href="#text-SW" transform="rotate(135)translate(200,0)rotate(-135)"/>
+			<use xlink:href="#text-SE" transform="rotate(45)translate(200,0)rotate(-45)"/>
+	 	</g>
+		<g style="font-size:18px;font-weight:normal" transform="translate(0,12)">
+			<use xlink:href="#text-ENE" transform="rotate(-22.5)translate(190,0)rotate(22.5)"/>
+			<use xlink:href="#text-NNE" transform="rotate(-67.5)translate(190,0)rotate(67.5)"/>
+			<use xlink:href="#text-NNW" transform="rotate(-112.5)translate(190,0)rotate(112.5)"/>
+			<use xlink:href="#text-WNW" transform="rotate(-157.5)translate(190,0)rotate(157.5)"/>
+			<use xlink:href="#text-WSW" transform="rotate(157.5)translate(190,0)rotate(-157.5)"/>
+			<use xlink:href="#text-SSW" transform="rotate(112.5)translate(190,0)rotate(-112.5)"/>
+			<use xlink:href="#text-SSE" transform="rotate(67.5)translate(190,0)rotate(-67.5)"/>
+			<use xlink:href="#text-ESE" transform="rotate(22.5)translate(190,0)rotate(-22.5)"/>
+	 	</g>
+	 </g>
+</svg>
